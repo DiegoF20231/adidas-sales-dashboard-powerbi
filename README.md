@@ -88,7 +88,7 @@ Ventas Totales = SUM(Fact_Sales[Total_Sales])
 
 1. Clona el repositorio: 
    ```bash
-   git clone [https://github.com/DiegoF20231/adidas-sales-dashboard.git](https://github.com/DiegoF20231/adidas-sales-dashboard.git)
+   git clone https://github.com/DiegoF20231/adidas-sales-dashboard.git
    ```
 2. Abre `[archivo].pbix` con [Power BI Desktop](https://powerbi.microsoft.com/desktop/).
 3. Si Power BI lo pide, actualiza la ruta de los datos en **Transformar datos → Parámetros** (`RutaDatos`).
