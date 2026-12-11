@@ -23,9 +23,9 @@
 
 - **Limpieza y tipado de datos:** Estandarización de tipos de datos (fechas, decimales y enteros), eliminación de registros duplicados para construir las tablas maestras y deshabilitación de carga de la tabla base (\`Sales Original\`) para optimizar el rendimiento del modelo.
 
-- **Recálculo de métricas y modelado:** Corrección del error de escala en origen recalculando \`Total\_Sales\` (\`Price per Unit \* Units Sold\`) y \`Operating\_Profit\` (\`Total\_Sales \* Operating Margin\`). Además, se unificó la jerarquía geográfica (\`Region\`, \`State\`, \`City\`) en una sola dimensión, se generaron llaves sustitutas (\*Index\*) para resolver IDs duplicados en los \*retailers\* y se cruzaron las dimensiones mediante \*Merge Queries\* con \`Fact\_Sales\`.
+- **Recálculo de métricas y modelado:** Corrección del error de escala en origen recalculando Total_Sales (Price per Unit * Units Sold) y Operating_Profit (Total_Sales * Operating Margin). Además, se unificó la jerarquía geográfica (Region, State, City) en una sola dimensión, se generaron llaves sustitutas (Index) para resolver IDs duplicados en los retailers y se cruzaron las dimensiones mediante Merge Queries con Fact_Sales.
 
-- **Tabla calendario:** Generada dinámicamente en DAX (\`Dim\_Calendar\`) cubriendo años completos (2020–2021) con jerarquías temporales (\`Year\`, \`Semestre\`, \`Cuatrimestre\`, \`Trimestre\`, \`Month Number\`, \`Month Name\`, \`Year-Month\`) y ordenación cronológica vinculada por número de mes.
+- **Tabla calendario:** Generada dinámicamente en DAX (Dim_Calendar) cubriendo años completos (2020–2021) con jerarquías temporales (Year, Semestre, Cuatrimestre, Month Number, Month Name, Year-Month) y ordenación cronológica vinculada por número de mes.
 
 
 
@@ -88,7 +88,7 @@ Ventas Totales = SUM(Fact_Sales[Total_Sales])
    ```bash
    git clone https://github.com/DiegoF20231/adidas-sales-dashboard.git
    ```
-2. Abre `[archivo].pbix` con [Power BI Desktop](https://powerbi.microsoft.com/desktop/).
+2. Abre `Adidas_Sales_Dashboard.pbix` con [Power BI Desktop](https://powerbi.microsoft.com/desktop/).
 3. Si Power BI lo pide, actualiza la ruta de los datos en **Transformar datos → Parámetros** (`RutaDatos`).
 4. Haz clic en **Actualizar**.
 
