@@ -23,11 +23,11 @@
 
 ## 🔄 Transformación (Power Query)
 
--**Limpieza y tipado de datos:** Estandarización de tipos de datos (fechas, decimales y enteros), eliminación de registros duplicados para construir las tablas maestras y deshabilitación de carga de la tabla base (\`Sales Original\`) para optimizar el rendimiento del modelo.
+- **Limpieza y tipado de datos:** Estandarización de tipos de datos (fechas, decimales y enteros), eliminación de registros duplicados para construir las tablas maestras y deshabilitación de carga de la tabla base (\`Sales Original\`) para optimizar el rendimiento del modelo.
 
--**Recálculo de métricas y modelado:** Corrección del error de escala en origen recalculando \`Total\_Sales\` (\`Price per Unit \* Units Sold\`) y \`Operating\_Profit\` (\`Total\_Sales \* Operating Margin\`). Además, se unificó la jerarquía geográfica (\`Region\`, \`State\`, \`City\`) en una sola dimensión, se generaron llaves sustitutas (\*Index\*) para resolver IDs duplicados en los \*retailers\* y se cruzaron las dimensiones mediante \*Merge Queries\* con \`Fact\_Sales\`.
+- **Recálculo de métricas y modelado:** Corrección del error de escala en origen recalculando \`Total\_Sales\` (\`Price per Unit \* Units Sold\`) y \`Operating\_Profit\` (\`Total\_Sales \* Operating Margin\`). Además, se unificó la jerarquía geográfica (\`Region\`, \`State\`, \`City\`) en una sola dimensión, se generaron llaves sustitutas (\*Index\*) para resolver IDs duplicados en los \*retailers\* y se cruzaron las dimensiones mediante \*Merge Queries\* con \`Fact\_Sales\`.
 
--**Tabla calendario:** Generada dinámicamente en DAX (\`Dim\_Calendar\`) cubriendo años completos (2020–2021) con jerarquías temporales (\`Year\`, \`Semestre\`, \`Cuatrimestre\`, \`Trimestre\`, \`Month Number\`, \`Month Name\`, \`Year-Month\`) y ordenación cronológica vinculada por número de mes.
+- **Tabla calendario:** Generada dinámicamente en DAX (\`Dim\_Calendar\`) cubriendo años completos (2020–2021) con jerarquías temporales (\`Year\`, \`Semestre\`, \`Cuatrimestre\`, \`Trimestre\`, \`Month Number\`, \`Month Name\`, \`Year-Month\`) y ordenación cronológica vinculada por número de mes.
 
 
 
