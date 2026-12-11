@@ -2,7 +2,7 @@
 
 > Dashboard interactivo en Power BI para analizar el rendimiento comercial, la estacionalidad y la rentabilidad de las ventas de Adidas en Estados Unidos durante 2020 y 2021.
 
-[Vista previa del dashboard](images/dashboard_img.png)
+![Vista previa del dashboard](images/dashboard_img.png)
 
 ## 📌 Resumen
 
@@ -90,7 +90,7 @@ Ventas Totales = SUM(Fact_Sales[Total_Sales])
    ```bash
    git clone https://github.com/DiegoF20231/adidas-sales-dashboard.git
    ```
-2. Abre `Adidas_Sales_Dashboard.pbix` con [Power BI Desktop](https://powerbi.microsoft.com/desktop/).
+2. Abre `[archivo].pbix` con [Power BI Desktop](https://powerbi.microsoft.com/desktop/).
 3. Si Power BI lo pide, actualiza la ruta de los datos en **Transformar datos → Parámetros** (`RutaDatos`).
 4. Haz clic en **Actualizar**.
 
@@ -109,7 +109,7 @@ Ventas Totales = SUM(Fact_Sales[Total_Sales])
 
 ## 🛠️ Herramientas
 
-[Power BI](https://img.shields.io/badge/Power_BI-F2C811?logo=powerbi&logoColor=black) [Power Query](https://img.shields.io/badge/Power_Query-217346) [DAX](https://img.shields.io/badge/DAX-0078D4)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?logo=powerbi&logoColor=black) ![Power Query](https://img.shields.io/badge/Power_Query-217346) ![DAX](https://img.shields.io/badge/DAX-0078D4)
 
 ## 👤 Autor
 
