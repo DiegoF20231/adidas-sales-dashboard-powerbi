@@ -19,7 +19,7 @@
 
 | Fuente | Descripción | Enlace |
  | --- | --- | --- |
- | Adidas Sales Dataset | Contiene registros transaccionales de ventas de Adidas en EE. UU. (9.652 filas y 14 columnas originales). | \[Kaggle - Adidas Sales Dataset\](https://www.kaggle.com/datasets/heemalichaudhari/adidas-sales-dataset) |
+ | Adidas Sales Dataset | Contiene registros transaccionales de ventas de Adidas en EE. UU. (9.652 filas y 14 columnas originales). | [Kaggle - Adidas Sales Dataset](https://www.kaggle.com/datasets/heemalichaudhari/adidas-sales-dataset) |
 
 ## 🔄 Transformación (Power Query)
 
