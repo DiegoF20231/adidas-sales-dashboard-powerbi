@@ -6,8 +6,6 @@
 
 ## 📌 Resumen
 
-\[2–3 líneas sobre el problema o la pregunta de negocio que resuelve el proyecto y el conjunto de datos que usa.\]
-
 **Preguntas que responde el dashboard:**
 
 - ¿Cuál es la evolución mensual de las ventas y en qué meses se concentran los picos estacionales de demanda?
