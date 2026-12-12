@@ -96,10 +96,9 @@ Ventas Totales = SUM(Fact_Sales[Total_Sales])
 
 ```text
 .
-├── Adidas US Sales Datasets.xlsx            # Datos en Excel
-├── images/                                  # Capturas del dashboard y del modelo
-├── Adidas_Sales_Dashboard.pbix              # Reporte de Power BI
-├── logo_naranjo.png                         # Logo de Adidas usado en el dashboard
+├── Adidas US Sales Datasets.xlsx                # Datos en Excel
+├── images/                                                  # Capturas del dashboard y del modelo
+├── Adidas_Sales_Dashboard.pbix               # Reporte de Power BI
 └── README.md
 
 
