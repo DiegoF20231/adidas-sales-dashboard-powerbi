@@ -78,7 +78,7 @@ Ventas Totales = SUM(Fact_Sales[Total_Sales])
 
 - **Desempeño global y estacionalidad:** Tras corregir los valores de origen, las ventas reales alcanzan **120,17 mill.** con un beneficio operativo de **47,22 mill.** y un margen promedio de **42,30 %**. La demanda presenta una marcada estacionalidad con picos en **julio (12,6 mill.)**,  **agosto (12,3 mill.)**  y **diciembre (11,4 mill.)**, frente a un mínimo en **marzo (7,7 mill.)**.
 
-- **Concentración por región, producto y canal:** La región **West** lidera la facturación con **36,44 mill.** (seguida por *Northeast* con 25,08 mill.). En productos, **Men's Street Footwear (27,7 mill.)** y **Women's Apparel (23,9 mill.)** encabezan las ventas, mientras que **West Gear (32,4 mill.)** y **Foot Locker (29,0 mill.)** se consolidan como los principales socios comerciales.
+- **Concentración por región, producto y canal:** La región **West** lidera la facturación con **36,44 mill.** (seguida por **Northeast** con 25,08 mill.). En productos, **Men's Street Footwear (27,7 mill.)** y **Women's Apparel (23,9 mill.)** encabezan las ventas, mientras que **West Gear (32,4 mill.)** y **Foot Locker (29,0 mill.)** se consolidan como los principales socios comerciales.
 
 - **Recomendación:** Priorizar el abastecimiento de inventario y campañas promocionales durante el verano (julio–agosto) y cierre de año (diciembre), fortaleciendo acuerdos con los tres *retailers* líderes y diseñando estrategias de expansión en las regiones de menor participación (*Midwest* con $16,67 mill. y *South* con $20,6 mill.).
 
